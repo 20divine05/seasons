@@ -2,7 +2,7 @@ import { motion } from "motion/react";
 import { Glass } from "./Glass";
 import t1 from "@/assets/team/Clifford.png";
 import t2 from "@/assets/team/mam.png";
-import t3 from "@/assets/team/kevi.jpeg";
+import t3 from "@/assets/team/kevi.jpeg.jpeg";
 
 const team = [
   { img: t1, name: "Clifford Prasad", role: "Founder" },
