@@ -46,22 +46,22 @@ const projectDetails = {
     detail:
       "The Atmosphere project is built around mood, texture and close-up landscape moments. Broad foliage, framed views and calm planting compositions create a refined setting that feels lush without becoming heavy. Each photo captures a different part of the spatial experience, from quiet corners to stronger architectural garden gestures.",
   },
-  charkos: {
+  Charkos: {
     desc: "A refined landscape commission shaped through layered planting, crisp edges and welcoming outdoor moments.",
     detail:
-      "The charkos project brings together clean landscape structure, softened planting layers and carefully composed views. Each garden pocket is planned to feel complete on its own while remaining connected to the larger outdoor experience, creating a calm and polished setting for everyday use.",
+      "The Charkos project brings together clean landscape structure, softened planting layers and carefully composed views. Each garden pocket is planned to feel complete on its own while remaining connected to the larger outdoor experience, creating a calm and polished setting for everyday use.",
   },
-  grandserene: {
+  Grandserene: {
     desc: "A graceful landscape setting with strong garden rhythm, mature planting character and quiet architectural balance.",
     detail:
-      "The grandserene project is arranged as a sequence of planted moments, balancing formal gestures with natural softness. Texture, scale and proportion guide the experience, allowing the landscape to frame the property without overwhelming it.",
+      "The Grandserene project is arranged as a sequence of planted moments, balancing formal gestures with natural softness. Texture, scale and proportion guide the experience, allowing the landscape to frame the property without overwhelming it.",
   },
-  indpro: {
+  Indpro: {
     desc: "A practical and elegant outdoor environment designed around durability, greenery and daily usability.",
     detail:
-      "The indpro project focuses on reliable landscape performance with a refined finish. Planting, circulation and open areas are organized to support frequent use while keeping the space visually lush, ordered and easy to maintain.",
+      "The Indpro project focuses on reliable landscape performance with a refined finish. Planting, circulation and open areas are organized to support frequent use while keeping the space visually lush, ordered and easy to maintain.",
   },
-  "indus international schools": {
+  "Indus International Schools": {
     desc: "A campus landscape shaped for daily student life, shaded movement and a polished institutional arrival.",
     detail:
       "The Indus International Schools project brings structured planting, durable outdoor edges and calm circulation together for a high-use academic environment. The landscape is designed to support movement, gathering and visual freshness while staying practical for long-term campus maintenance.",
@@ -71,52 +71,52 @@ const projectDetails = {
     detail:
       "The Pelicanpub project uses planting density, hardscape rhythm and atmospheric details to create a landscape that feels inviting from the first glance. The design supports movement, pause and visual interest across the full site.",
   },
-  roys: {
+  Roys: {
     desc: "A lush residential landscape composed with soft green edges, balanced planting and calm outdoor corners.",
     detail:
-      "The roys project softens the built environment through layered greenery, clean ground planes and comfortable garden transitions. It is designed to feel fresh, lived-in and visually composed through changing light and seasons.",
+      "The Roys project softens the built environment through layered greenery, clean ground planes and comfortable garden transitions. It is designed to feel fresh, lived-in and visually composed through changing light and seasons.",
   },
-  sankalp: {
+  Sankalp: {
     desc: "A thoughtfully organized garden project focused on clean circulation, healthy planting and long-term care.",
     detail:
-      "The sankalp project brings structure and softness together through measured pathways, planting groups and practical landscape detailing. The result is an outdoor space that feels considered, manageable and visually generous.",
+      "The Sankalp project brings structure and softness together through measured pathways, planting groups and practical landscape detailing. The result is an outdoor space that feels considered, manageable and visually generous.",
   },
-  sapa: {
+  Sapa: {
     desc: "A vibrant landscape with layered plant palettes, garden detail and a strong connection to outdoor living.",
     detail:
-      "The sapa project highlights texture, color and planted depth. From close-up garden details to broader outdoor views, the space is shaped to feel immersive, fresh and easy to enjoy throughout the day.",
+      "The Sapa project highlights texture, color and planted depth. From close-up garden details to broader outdoor views, the space is shaped to feel immersive, fresh and easy to enjoy throughout the day.",
   },
-  sjr: {
+  Sjr: {
     desc: "A complete landscape transformation with composed greenery, polished outdoor zones and refined finishing.",
     detail:
-      "The sjr project is designed as a complete outdoor experience, with planting, paths and usable areas working together as one composition. It balances strong presentation with everyday practicality, creating a landscape that feels finished and welcoming.",
+      "The Sjr project is designed as a complete outdoor experience, with planting, paths and usable areas working together as one composition. It balances strong presentation with everyday practicality, creating a landscape that feels finished and welcoming.",
   },
 };
 
 const projects = [
   {
-    title: "indus international schools",
+    title: "Indus International Schools",
     gallery: portfolioFolders.indus,
     year: "2026",
     layout: "xl:col-span-3 xl:row-span-3",
     tone: "Campus Landscape",
   },
   {
-    title: "sankalp",
+    title: "Sankalp",
     gallery: portfolioFolders.sankalp,
     year: "2025",
     layout: "xl:col-span-2 xl:row-span-2",
     tone: "Structured Calm",
   },
   {
-    title: "sapa",
+    title: "Sapa",
     gallery: portfolioFolders.sapa,
     year: "2024",
     layout: "xl:col-span-3 xl:row-span-2",
     tone: "Outdoor Living",
   },
   {
-    title: "grandserene",
+    title: "Grandserene",
     gallery: portfolioFolders.grandseran,
     year: "2023",
     layout: "xl:col-span-2 xl:row-span-2",
@@ -137,28 +137,28 @@ const projects = [
     tone: "Hospitality Landscape",
   },
   {
-    title: "roys",
+    title: "Roys",
     gallery: portfolioFolders.roys,
     year: "2026",
     layout: "xl:col-span-1 xl:row-span-2",
     tone: "Soft Greens",
   },
   {
-    title: "indpro",
+    title: "Indpro",
     gallery: portfolioFolders.indpro,
     year: "2024",
     layout: "xl:col-span-1 xl:row-span-2",
     tone: "Built Landscape",
   },
   {
-    title: "charkos",
+    title: "Charkos",
     gallery: portfolioFolders.charkos,
     year: "2024",
     layout: "xl:col-span-2 xl:row-span-2",
     tone: "Private Garden",
   },
   {
-    title: "sjr",
+    title: "Sjr",
     gallery: portfolioFolders.sjr,
     year: "2026",
     layout: "xl:col-span-3 xl:row-span-4",
@@ -178,7 +178,7 @@ export function Portfolio() {
   const [activeProjectImage, setActiveProjectImage] = useState<string | null>(null);
 
   return (
-    <section id="portfolio" className="relative py-32 px-6">
+    <section id="portfolio" className="relative pt-44 sm:pt-52 pb-32 px-4 sm:px-6">
       <div className="mx-auto max-w-7xl">
         <div className="mb-16 flex flex-col justify-between gap-10 lg:flex-row lg:items-end">
           <div>
@@ -192,12 +192,6 @@ export function Portfolio() {
               Places we have <span className="italic text-gradient">shaped.</span>
             </h2>
           </div>
-          <button
-            type="button"
-            className="glass inline-flex w-fit items-center gap-2 rounded-full px-6 py-3 text-sm transition-colors hover:bg-white/10"
-          >
-            Full portfolio <ArrowUpRight className="h-4 w-4" />
-          </button>
         </div>
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:auto-rows-[118px] xl:grid-cols-6 xl:grid-flow-dense">
@@ -318,7 +312,7 @@ export function Portfolio() {
                   {activeProject.place} - {activeProject.year}
                 </span>
               </div>
-              <h3 id="project-detail-title" className="font-display text-4xl leading-tight md:text-6xl">
+              <h3 id="project-detail-title" className="font-display text-4xl leading-tight md:text-6xl capitalize">
                 {activeProject.title}
               </h3>
               <p className="mt-6 text-base leading-relaxed text-foreground/70">

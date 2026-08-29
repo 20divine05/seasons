@@ -5,18 +5,15 @@ import { Glass } from "./Glass";
 const quotes = [
   {
     quote: "I have been taking their service from the last one year for 3 sites. Clifford and Kevin are very humble and always available for any issues. Satisfied with their maintenance for our garden.",
-    name: "Maria Kulsum.",
-    role: "Estate owner, Connecticut",
+    name: "Maria Kulsum",
   },
   {
     quote: "Five years in, every stone has settled exactly where it was meant to. The vision is even more present than at install.",
-    name: "sudha u.s.",
-    role: "Private clients",
+    name: "Sudha U.S.",
   },
   {
     quote: "SeasonsLandscapers are the only studio I'd trust on a project of this scale. They are absolute masters of restraint.",
-    name: "Garima Batra.",
-    role: "Architect, Studio Bouchard",
+    name: "Garima Batra",
   },
 ];
 
@@ -61,7 +58,6 @@ export function Testimonials() {
               </div>
               <div className="pt-5 border-t border-white/10">
                 <div className="font-medium">{q.name}</div>
-                <div className="text-xs uppercase tracking-[0.2em] text-foreground/55 mt-1">{q.role}</div>
               </div>
             </Glass>
           ))}

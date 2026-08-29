@@ -2,11 +2,11 @@ import { motion } from "motion/react";
 import { Glass } from "./Glass";
 import t1 from "@/assets/team/Clifford.png";
 import t2 from "@/assets/team/mam.png";
-import t3 from "@/assets/team/kevi.jpeg.jpeg";
+import t3 from "@/assets/team/sharon.jpg";
 
 const team = [
   { img: t1, name: "Clifford Prasad", role: "Founder" },
-  { img: t2, name: "Sharon Prasad", role: "plant stylist" },
+  { img: t2, name: "Sharon Prasad", role: "Plant Stylist" },
   { img: t3, name: "Kevin Prasad", role: "Founder" },
 ];
 

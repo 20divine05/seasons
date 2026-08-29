@@ -66,7 +66,7 @@ export function Services() {
   const [activeService, setActiveService] = useState<(typeof services)[number] | null>(null);
 
   return (
-    <section id="services" className="relative py-32 px-6">
+    <section id="services" className="relative pt-44 sm:pt-52 pb-32 px-6">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10 mb-16">
           <div className="max-w-2xl">

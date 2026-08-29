@@ -3,7 +3,7 @@ import { BrandLogo } from "./BrandLogo";
 export function Footer() {
   const getHref = (item: string) => {
     if (item.includes("@")) return `mailto:${item}`;
-    if (item.startsWith("+91")) return "tel:+91 9900053707";
+    if (item.startsWith("+91")) return `tel:${item.replace(/\s+/g, "")}`;
     if (item === "Instagram") return "https://www.instagram.com/seasonslandscapers/";
     return "#";
   };
@@ -24,7 +24,7 @@ export function Footer() {
 
           {[
             { h: "Studio", l: ["Services", "Portfolio", "About"] },
-            { h: "Contact", l: ["SeasonsLandscapers", "+91 9900053707", "seasonslandscapersinfo@gmail.com"] },
+            { h: "Contact", l: ["SeasonsLandscapers", "+91 9900053707", "+91 8217777927", "seasonslandscapersinfo@gmail.com"] },
             { h: "Follow", l: ["Instagram"] },
           ].map((col) => (
             <div key={col.h} className="md:col-span-2">

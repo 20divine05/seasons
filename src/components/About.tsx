@@ -10,7 +10,7 @@ const points = [
 
 export function About() {
   return (
-    <section id="about" className="relative py-32 px-6">
+    <section id="about" className="relative pt-44 sm:pt-52 pb-32 px-6">
       <div className="max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-center">
         <motion.div
           initial={{ opacity: 0, x: -40 }}
@@ -28,9 +28,6 @@ export function About() {
             />
             <div className="absolute inset-0 bg-gradient-to-tr from-[oklch(0.13_0.03_155/0.4)] to-transparent" />
           </div>
-
-          {/* Floating glass info card */}
-         
         </motion.div>
 
         <div className="lg:col-span-6 lg:pl-10">
